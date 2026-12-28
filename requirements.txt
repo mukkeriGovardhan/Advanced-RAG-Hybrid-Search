@@ -1,0 +1,8 @@
+streamlit
+pypdf
+sentence-transformers
+faiss-cpu
+rank-bm25
+groq
+ragas==0.4.4
+openai
